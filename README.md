@@ -1,11 +1,35 @@
-# ⚡ A4OTAK Suite v2.0.2 — PC Optimizer & Hardware Checker
+# ⚡ A4OTAK Suite — PC Optimizer & Hardware Checker
 
-Комплекс для оптимизации Windows, снижения задержки ввода (Input Lag) и диагностики ПК.
+![Version](https://img.shields.io/badge/Version-2.0.3-blueviolet)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue)
+![Languages](https://img.shields.io/badge/Languages-RU%20%7C%20UA%20%7C%20EN-green)
 
-### 📦 Что входит в архив:
-- **A4OTAK PC Checker** *(бесплатно)* — быстрая диагностика железа, проверка MSI Mode, износа батареи, температур, автозагрузки и поиск скрытых майнеров.
-- **A4OTAK Optimizer** — умный Game Booster (таймер ядра 0.5 мс, высокий приоритет процессов, автоочистка Standby List), готовые анти-фриз пресеты для **Rust** и **CS2**, очистка системы и безопасный откат любых изменений.
+Комплекс инструментов для оптимизации Windows, управления системными ресурсами и диагностики ПК.
 
-### 📥 Скачать и получить ключ активации:
-1. Перейдите в раздел **[Releases](https://github.com/A4otak/A4OTAK-Suite/releases/latest)** и скачайте `.zip` архив из блока **Assets**.
-2. Для активации **A4OTAK Optimizer** получите лицензионный ключ в официальном Telegram-боте: **[@Aptimizer_bot](https://t.me/Aptimizer_bot)**
+### 🔍 A4OTAK PC Checker — бесплатно
+
+- Комплексная диагностика оборудования.
+- Визуализация модулей оперативной памяти.
+- Проверка частоты ОЗУ и рекомендации по XMP.
+- Диагностика накопителей, видеокарт и батареи.
+- Проверка автозагрузки и подозрительных процессов.
+
+### 🚀 A4OTAK Optimizer
+
+- Автоматическая оптимизация Windows.
+- Smart Game Booster.
+- Умная очистка оперативной памяти.
+- Игровые пресеты для Rust и CS2.
+- Очистка системы и управление автозагрузкой.
+- Восстановление исходных настроек.
+- Четыре темы оформления и три языка.
+
+### 📥 Скачать и активировать
+
+1. [Скачать актуальную версию](https://github.com/A4otak/A4OTAK-Suite/releases/latest).
+2. Распаковать все файлы архива в одну папку.
+3. Для активации Optimizer получить лицензионный ключ через официального Telegram-бота: [@Aptimizer_bot](https://t.me/Aptimizer_bot).
+
+---
+
+**A4OTAK Suite — Optimize. Diagnose. Play.**
