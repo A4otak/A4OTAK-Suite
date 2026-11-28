@@ -1,6 +1,6 @@
 # ⚡ A4OTAK Suite — PC Optimizer & Hardware Checker
 
-![Version](https://img.shields.io/badge/Version-2.0.3-blueviolet)
+![Version](https://img.shields.io/badge/Version-2.1.0-blueviolet)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue)
 ![Languages](https://img.shields.io/badge/Languages-RU%20%7C%20UA%20%7C%20EN-green)
 
