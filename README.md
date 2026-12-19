@@ -1,6 +1,6 @@
 # ⚡ A4OTAK Suite — PC Optimizer & Hardware Checker
 
-![Version](https://img.shields.io/badge/Version-2.1.0-blueviolet)
+![Version](https://img.shields.io/badge/Version-2.1.1-blueviolet)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue)
 ![Languages](https://img.shields.io/badge/Languages-RU%20%7C%20UA%20%7C%20EN-green)
 
@@ -23,6 +23,9 @@
 - Очистка системы и управление автозагрузкой.
 - Восстановление исходных настроек.
 - Четыре темы оформления и три языка.
+- Анализ производительности (FPS, 1% / 0,1% Low, время кадра) и умный анализ фризов.
+- A4OTAK Benchmark — 3D-тестирование компонентов с сохранением истории.
+- Встроенный Speed Test в разделе «Интернет».
 
 ### 📥 Скачать и активировать
 
